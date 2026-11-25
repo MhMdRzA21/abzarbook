@@ -81,7 +81,7 @@ function serveStatic(req, res) {
     res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', ...SECURITY });
     return res.end(JSON.stringify({
       ok: true,
-      convert: fs.existsSync(path.join(ROOT, 'convert', 'index.html')),
+      convert: fs.existsSync(path.join(ROOT, 'convert', 'tools.html')),
       api: apiReady,
     }));
   }
